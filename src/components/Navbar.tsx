@@ -25,7 +25,7 @@ export default function Navbar() {
       </div>
       <div className="flex-1 flex justify-center">
         <Link href="/">
-          <h1 className="text-2xl font-serif font-bold tracking-[0.1em] uppercase">Velluto</h1>
+          <h1 className="text-2xl font-serif font-bold tracking-[0.1em] uppercase">Kopi Mantap Jaya</h1>
         </Link>
       </div>
       <div className="flex-1 flex justify-end gap-6 items-center">

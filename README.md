@@ -1,4 +1,4 @@
-# Velluto Roasters
+# Kopi Mantap Jaya
 
 A premium, artisanal coffee shop catalog experience.
 

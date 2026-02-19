@@ -16,7 +16,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Velluto Roasters | The Art of the Perfect Pour",
+  title: "Kopi Mantap Jaya | The Art of the Perfect Pour",
   description: "Experience the pinnacle of artisanal coffee roasting. Minimalist, premium, and sophisticated.",
   icons: {
     icon: "/icon.svg",
